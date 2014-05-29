@@ -25,7 +25,7 @@ The following lists show the built-in operators and functions that are included 
 | !=       | Returns 1 if the left side is not equal to the right. |
 | &        | Returns 1 if both sides are not equal to 0. <br>Returns 1 if one or both sides are not equal to 1. |
 
-### Built-in Functions
+### Functions
 
 | Function | Description |
 | :------- | :---------- |
