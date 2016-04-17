@@ -15,15 +15,15 @@ The following lists show the built-in operators and functions that are included 
 
 | Operator | Description |
 | :------- | :---------- |
-| =        | Returns 1 if both sides are equal. |
 | ==       | Returns 1 if both sides are equal. |
+| !=       | Returns 1 if the left side is not equal to the right. |
+| <>       | Returns 1 if the left side is not equal to the right. |
 | <        | Returns 1 if left side is less than the right. |
 | >        | Returns 1 if left side is greater than the right. |
 | <=       | Returns 1 if the left side is less than or equal to the right. |
 | >=       | Returns 1 if the left side is greater than or equal to the right. |
-| <>       | Returns 1 if the left side is not equal to the right. |
-| !=       | Returns 1 if the left side is not equal to the right. |
-| &        | Returns 1 if both sides are not equal to 0. <br>Returns 1 if one or both sides are not equal to 1. |
+| &&       | Returns 1 if both sides are true. |
+| ||       | Returns 1 if either side is true. |
 
 ### Functions
 
