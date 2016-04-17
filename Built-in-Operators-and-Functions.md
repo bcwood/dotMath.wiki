@@ -23,7 +23,7 @@ The following lists show the built-in operators and functions that are included 
 | <=       | Returns 1 if the left side is less than or equal to the right. |
 | >=       | Returns 1 if the left side is greater than or equal to the right. |
 | &&       | Returns 1 if both sides are true. |
-| ||       | Returns 1 if either side is true. |
+| \|\|     | Returns 1 if either side is true. |
 
 ### Functions
 
