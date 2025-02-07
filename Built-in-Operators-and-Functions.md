@@ -47,6 +47,6 @@ The following lists show the built-in operators and functions that are included 
 | sqrt     | Returns the square root of the specified number. |
 | tan      | Returns the tangent of the specified angle. |
 | tanh     | Returns the hyperbolic tangent of the specified angle. |
-| min      | `min(expr1, expr2)` <br>Returns the minimum value among 2 elements. |
-| max      | `max(expr1, expr2)` <br>Returns the maximum value among 2 elements. |
-| if       | `if(binaryExpression, trueExpression, falseExpression)` <br>If the value of `binaryExpression` is true, the `trueExpression` evaluation is returned. Otherwise the `falseExpression` is returned. |
+| min      | `min(expr1; expr2)` <br>Returns the minimum value among 2 elements. |
+| max      | `max(expr1; expr2)` <br>Returns the maximum value among 2 elements. |
+| if       | `if(binaryExpression; trueExpression; falseExpression)` <br>If the value of `binaryExpression` is true, the `trueExpression` evaluation is returned. Otherwise the `falseExpression` is returned. |
